@@ -55,7 +55,7 @@
 
             outputHashMode = "recursive";
             outputHashAlgo = "sha256";
-            outputHash = "sha256-5WJVuQlCekkUX8tGSQkR33nIKAMw6cGFYSg1ISqnxHk=";
+            outputHash = "sha256-+PSuBXsJu69XZjfcbbpEMg04keAP0iIjuD3Na4jcbHI=";
           };
 
           nativeBuildInputs = with pkgs; [
